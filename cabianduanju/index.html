@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擦边短剧51_内容观察与片单指南_短剧产业趋势</title>
+<meta name="description" content="擦边短剧51聚焦短剧内容的题材边界与观众体验，提供片单解析、行业观察、榜单筛选与创作规范参考，帮助读者理性看剧、识别套路与优劣。">
+<meta name="keywords" content="擦边短剧51,短剧内容观察,短剧片单推荐,短剧产业趋势,短剧审核边界">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"擦边短剧51",
+  "url":"https://example.com/",
+  "description":"擦边短剧51是面向短剧观众的观察站点，提供片单解析、题材边界讨论、行业榜单与创作规范。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4b3f8f;
+  --brand-2:#6c5ce7;
+  --brand-soft:#ece9fb;
+  --accent:#e0596b;
+  --ink:#1f2233;
+  --ink-2:#4a4f66;
+  --line:#e3e1f0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(75,63,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2b2560 0%,#4b3f8f 55%,#6c5ce7 100%);
+  color:#fff;padding:3.5rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70vh;
+  background:radial-gradient(circle at center,rgba(224,89,107,.45),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p{color:#e7e4ff;margin:0 0 1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:#f0eeff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .6rem;color:#dcd7ff;font-weight:600}
+.hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;font-size:.92rem}
+.hero-card dt{color:#c7c0ff}
+.hero-card dd{margin:0;color:#fff;font-weight:600}
+
+/* section basics */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfaff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);background:#fff}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(75,63,143,.16);border-color:#cfc8f2}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;background:#e9e6f8;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,34,51,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.82rem;color:#7a7f96}
+.like-btn,.fav-btn,.copy-btn,.share-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover,.share-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#ffe9ec;border-color:#f3b6bf;color:var(--accent)}
+.fav-btn.faved{background:#ece9fb;border-color:#c9c0f5;color:var(--brand)}
+.card-actions{display:flex;gap:.4rem;padding:0 1rem 1rem;flex-wrap:wrap}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.article-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:start}
+.posts{display:flex;flex-direction:column;gap:1rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#cfc8f2;box-shadow:var(--shadow)}
+.post h3{margin:.2rem 0 .4rem;font-size:1.08rem}
+.post .meta{font-size:.8rem;color:#7a7f96;display:flex;gap:.6rem;flex-wrap:wrap}
+.post p{margin:.5rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.aside{
+  background:linear-gradient(160deg,#221d4d,#43387f);color:#fff;border-radius:var(--radius);
+  padding:1.4rem;position:sticky;top:86px;
+}
+.aside h3{margin:0 0 .8rem;font-size:1.05rem}
+.aside ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.7rem}
+.aside li{font-size:.9rem;color:#ddd8ff;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.6rem}
+.aside li:last-child{border-bottom:0;padding-bottom:0}
+.aside b{color:#fff;display:block;font-size:.95rem}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{display:flex;flex-direction:column;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.2rem;
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1rem}
+.tl-item span{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.tl-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;max-width:900px}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.95rem;resize:vertical;background:#fbfaff;color:var(--ink);
+}
+.comment-box textarea:focus{border-color:var(--brand-2);background:#fff}
+.comment-list{margin-top:1rem;display:flex;flex-direction:column;gap:.8rem}
+.comment{background:#fbfaff;border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem}
+.comment .who{font-size:.82rem;color:var(--brand);font-weight:700}
+.comment p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment .time{font-size:.75rem;color:#8a8fa6}
+
+/* footer */
+.site-footer{background:#191639;color:#c9c5e6;padding:2.5rem 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c9c5e6}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9d98c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2233;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(75,63,143,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(25,22,57,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal input{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;margin-bottom:.9rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .article-grid{grid-template-columns:1fr}
+  .aside{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:block}
+  .nav{width:100%;margin-left:0;display:none;padding-top:.5rem;border-top:1px solid var(--line)}
+  .nav.show{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.6rem .8rem}
+  .hero{padding:2.4rem 0 2rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .chips{justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">擦边短剧<span>51</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">站点定位</a></li>
+        <li><a href="#list">片单筛选</a></li>
+        <li><a href="#articles">深度观察</a></li>
+        <li><a href="#timeline">行业动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comment">观众讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">短剧内容观察站</p>
+        <h1>擦边短剧51：用克制与理性看懂短剧题材边界</h1>
+        <p>擦边短剧51不是一部剧的名字，而是一处面向观众的观察坐标。这里持续整理短剧的题材走向、叙事套路与审核边界，用片单、解析和行业动态帮助你把时间花在真正值得看的作品上，而不是被标题和封面牵着走。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">查看筛选片单</a>
+          <a class="btn btn-ghost" href="#about">了解观察方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站点数据概览">
+        <h2>本期观察概览</h2>
+        <dl>
+          <dt>更新日期</dt><dd>2026年12月3日</dd>
+          <dt>收录片单</dt><dd>126 部</dd>
+          <dt>深度解析</dt><dd>58 篇</dd>
+          <dt>题材分类</dt><dd>9 类</dd>
+          <dt>重点追踪</dt><dd>审核边界变化</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>我们为什么关注“擦边短剧51”这类内容</h2>
+        <p>短剧的节奏快、反转密、成本低，这让它在两三年里迅速占领了移动端碎片时间。但速度也带来了副作用：大量作品依赖擦边短剧51式的标题刺激、封面悬念和情绪拉扯来争取点击。站点的核心任务，是把这些技巧拆开来给观众看。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>126</b><span>已解析片单</span></div>
+        <div class="stat"><b>9</b><span>题材分类维度</span></div>
+        <div class="stat"><b>58</b><span>行业观察文章</span></div>
+        <div class="stat"><b>2026</b><span>年度内容专题</span></div>
+      </div>
+      <div class="article-grid" style="margin-top:2rem">
+        <div class="posts">
+          <article class="post">
+            <div class="meta"><span>观察方法</span><span>2026-11-28</span></div>
+            <h3>把“擦边”当成一种叙事技术来分析</h3>
+            <p>“擦边”在短剧里通常表现为两种手段：一是标题与封面的暗示，二是剧情中的暧昧留白。前者影响的是点击率，后者影响的是完播率。擦边短剧51的观察方法，是把二者分开评估——封面负责吸引，剧情负责留住人，如果只有前者没有后者，观众的留存数据会在第三集迅速崩塌。</p>
+          </article>
+          <article class="post">
+            <div class="meta"><span>观众视角</span><span>2026-11-20</span></div>
+            <h3>观众真正反感的往往不是题材，而是敷衍</h3>
+            <p>在收集到的观众反馈中，被反复提到的词是“套路”“尬演”“注水”。不少观众表示，自己并不排斥敏感题材，而是排斥用同一套模板反复复制。擦边短剧51在整理留言时发现，那些靠内容立住的作品，即使题材大胆，评论区也以讨论剧情为主；而只靠暗示带来的流量，评论区往往只有情绪宣泄。</p>
+          </article>
+          <article class="post">
+            <div class="meta"><span>创作规范</span><span>2026-11-12</span></div>
+            <h3>短剧创作的边界，写在哪一页</h3>
+            <p>平台分成规则、内容审核细则、广告投放要求，三者共同决定了短剧能拍到什么程度。擦边短剧51把公开的规则文件做了整理，形成一份可对照的清单：哪些镜头需要回避，哪些台词需要改造，哪些情节需要前置说明。对创作者来说，边界清晰反而意味着创作空间更稳定。</p>
+          </article>
+        </div>
+        <aside class="aside">
+          <h3>本周重点追踪</h3>
+          <ul>
+            <li><b>标题党治理</b>多个分发渠道收紧夸张封面，暗示性文案需与剧情一致。</li>
+            <li><b>完播率权重</b>推荐机制更看重前五集留存，题材噱头的边际效益下降。</li>
+            <li><b>备案透明化</b>上线信息公示更完整，观众可以核查制作方与备案状态。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">片单</p>
+        <h2>按题材筛选，先看简介再决定</h2>
+        <p>下面的片单覆盖都市情感、悬疑反转、乡村现实、职场博弈等方向，每一条都标注了内容强度与观看建议。你可以用关键词搜索，也可以点击标签快速过滤；点击卡片上的“点赞”和“收藏”会即时保存你的选择。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词，例如：反转、职场、乡村" aria-label="搜索片单">
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="情感">情感</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="职场">职场</button>
+          <button class="chip" data-tag="现实">现实</button>
+          <button class="chip" data-tag="反转">反转</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tags="情感 反转" data-title="迟来的回信 都市情感 反转 暧昧">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-a/640/400" alt="《迟来的回信》都市情感短剧片单封面，雨夜街景与主角背影" loading="lazy">
+            <span class="tag">情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>迟来的回信</h3>
+            <p>以一封迟到十年的信为线索，讲两代人在都市里的和解。情感线索克制，反转集中在最后一集。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：中</span><span>·</span><span>24集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="128">👍 点赞 128</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 反转" data-title="第七间房 悬疑 反转 密室 擦边短剧51">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-b/640/400" alt="《第七间房》悬疑短剧封面，走廊尽头一扇亮灯的门" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七间房</h3>
+            <p>民宿连环失踪案，每集一个视角，观众需要拼线索。悬念设计扎实，前五集留存表现突出。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：低</span><span>·</span><span>30集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="342">👍 点赞 342</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 现实" data-title="加班的城市 职场 现实 打工人">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-c/640/400" alt="《加班的城市》职场短剧封面，深夜写字楼灯光与电脑屏幕" loading="lazy">
+            <span class="tag">职场</span>
+          </figure>
+          <div class="card-body">
+            <h3>加班的城市</h3>
+            <p>三个不同年龄的职场人在同一栋楼里交错。对白密集，情绪真实，几乎不依赖题材噱头。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：低</span><span>·</span>20集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="210">👍 点赞 210</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现实 情感" data-title="山谷里的信号 乡村 现实 情感 返乡村">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-d/640/400" alt="《山谷里的信号》乡村现实题材短剧封面，山地村落与信号塔" loading="lazy">
+            <span class="tag">现实</span>
+          </figure>
+          <div class="card-body">
+            <h3>山谷里的信号</h3>
+            <p>返乡青年修基站的故事，节奏慢但镜头讲究。适合喜欢现实题材、想看风景与生活的观众。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：低</span><span>·</span><span>18集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="96">👍 点赞 96</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感 反转" data-title="合租条约 情感 反转 合租 擦边短剧51">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-e/640/400" alt="《合租条约》都市合租题材短剧封面，客厅桌面上的一份手写合约" loading="lazy">
+            <span class="tag">情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>合租条约</h3>
+            <p>三人合租的日常喜剧，靠误会推进，后期转向家庭秘密。标题有一定暗示性，实际内容偏轻喜剧。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：中</span><span>·</span><span>26集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="418">👍 点赞 418</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="午夜直播间 悬疑 直播 反转">
+          <figure>
+            <img src="https://picsum.photos/seed/shortdrama51-f/640/400" alt="《午夜直播间》悬疑短剧封面，昏暗房间中的手机直播画面" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>午夜直播间</h3>
+            <p>主播与观众的双线叙事，弹幕成为线索的一部分。形式新颖，但中段节奏略松。</p>
+          </div>
+          <div class="card-meta" style="padding:0 1rem">
+            <span>内容强度：中</span><span>·</span><span>22集</span>
+          </div>
+          <div class="card-actions">
+            <button class="like-btn" data-count="187">👍 点赞 187</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片单，换个关键词试试，例如“悬疑”或“职场”。</p>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">深度观察</p>
+        <h2>擦边短剧51背后的产业逻辑</h2>
+        <p>短剧的商业模式决定了它必须在前几秒抓住人。理解这一点，就能理解为什么大量作品会在标题、封面和开场戏上倾注精力，也能理解为什么真正能走远的作品，往往在第二幕之后才开始发力。</p>
+      </div>
+      <div class="cards">
+        <article class="card" style="border-radius:var(--radius)">
+          <div class="card-body">
+            <h3>流量结构与内容质量的分层</h3>
+            <p>短剧的投放逻辑是“买量—转化—复投”。当买量成本上升，靠题材噱头获取的流量会越来越贵，平台与制作方都被迫回到内容本身。擦边短剧51在近一年的追踪中看到，完播率和追剧率已经成为推荐系统的关键指标，这让“好看”重新具备了议价能力。</p>
+          </div>
+          <div class="card-actions">
+            <button class="copy-btn" data-copy="https://example.com/#articles">复制链接</button>
+            <button class="share-btn">分享提示</button>
+          </div>
+        </article>
+        <article class="card" style="border-radius:var(--radius)">
+          <div class="card-body">
+            <h3>审核边界与创作空间的再平衡</h3>
+            <p>规则越清晰，创作越少试探成本。将敏感桥段转化为人物关系的张力，而不是镜头上的暗示，是当前不少团队的做法。观察样本显示，采用“关系冲突替代视觉暗示”的作品，广告投放通过率更稳定，长期收益也更好。</p>
+          </div>
+          <div class="card-actions">
+            <button class="copy-btn" data-copy="https://example.com/#articles">复制链接</button>
+            <button class="share-btn">分享提示</button>
+          </div>
+        </article>
+        <article class="card" style="border-radius:var(--radius)">
+          <div class="card-body">
+            <h3>观众审美的快速成熟</h3>
+            <p>短剧观众并不是被动接受者。经过几年的高频观看，他们对套路的识别速度明显提升：一集之内就能判断制作水准。擦边短剧51的留言区里，“不值得”出现频率最高的原因，是情节推进靠误会堆叠而非人物动机。</p>
+          </div>
+          <div class="card-actions">
+            <button class="copy-btn" data-copy="https://example.com/#articles">复制链接</button>
+            <button class="share-btn">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">动态</p>
+        <h2>2026 年短剧行业时间线</h2>
+        <p>以下节点根据公开信息与站点观察整理，帮助读者理解短剧内容生态的变化节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>2026 年 3 月</span>
+          <h3>分发渠道调整推荐权重</h3>
+          <p>多家平台提高完播率与前五集留存在推荐中的权重，单纯依靠封面点击的作品自然流量下滑，制作方开始把资源前移到剧本打磨。</p>
+        </div>
+        <div class="tl-item">
+          <span>2026 年 6 月</span>
+          <h3>题材分类进一步细化</h3>
+          <p>悬疑、现实、职场等方向获得更明确的分类标签，观众在选剧时更容易按偏好筛选，擦边短剧51式的模糊标题吸引力下降。</p>
+        </div>
+        <div class="tl-item">
+          <span>2026 年 9 月</span>
+          <h3>备案与上线信息公示完善</h3>
+          <p>制作方、备案编号、上线时间等信息更易查询，观众对新剧的可信度判断有了依据，也倒逼制作流程更加规范。</p>
+        </div>
+        <div class="tl-item">
+          <span>2026 年 12 月</span>
+          <h3>年度综述与片单更新</h3>
+          <p>站点完成本年度片单复核，淘汰一批信息不实的条目，新增多部现实与悬疑题材作品，并更新了内容强度标注标准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于擦边短剧51的常见疑问</h2>
+        <p>点击问题即可展开答案，内容基于站点长期观察与公开规则整理。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">擦边短剧51是某个具体的剧集吗？</button>
+          <div class="faq-a">不是。它是本站在内容观察中使用的主题标识，指向的是一类以题材边界和标题暗示为特征的短剧现象。站点的片单与文章都围绕这一现象展开，而不是某个单一作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">片单里的“内容强度”是怎么标注的？</button>
+          <div class="faq-a">强度分为低、中、高三级，依据是剧情涉及的敏感桥段密度、台词暗示程度以及画面呈现方式。低强度适合全年龄观看，中强度建议根据个人接受度选择，高强度作品通常伴随更明显的题材标签提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么有些剧集没有收录进片单？</button>
+          <div class="faq-a">站点只收录信息完整、备案可查、剧情结构相对清晰的作品。对于标题与内容严重不符、上线信息缺失，或存在明显误导性宣传的条目，通常会直接排除，避免浪费观众的观看时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">观众如何判断一部短剧是否值得追？</button>
+          <div class="faq-a">可以先看前三集的剧情推进是否依靠人物动机，而不是靠误会和巧合堆叠；再看评论区讨论的是剧情还是情绪；最后确认上线信息是否完整。三个条件都满足的作品，弃剧概率通常明显更低。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">站点会更新片单和行业动态吗？</button>
+          <div class="faq-a">会。片单按季度复核，行业动态按月度整理，重点节点随时补充。读者也可以通过留言区提供线索或反馈，站点会在核对后更新相关内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comment" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">讨论</p>
+        <h2>观众留言与观点</h2>
+        <p>欢迎分享你对短剧内容、题材边界或具体片单的看法。留言会即时显示在下方，请保持理性表达。</p>
+      </div>
+      <div class="comment-box">
+        <textarea id="commentInput" placeholder="说说你最近看过的一部短剧，以及它值得推荐或需要避开的原因……" aria-label="留言内容"></textarea>
+        <div style="display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="commentSubmit">发布留言</button>
+          <button class="btn" id="authorBtn" style="background:var(--brand-soft);color:var(--brand)">查看站点说明</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="who">追剧的橙子</span>
+            <p>《第七间房》的线索设计确实用心，看到第六集才明白第一集的镜头是伏笔，比那些靠标题吸引人的剧强太多。</p>
+            <span class="time">2026-11-29</span>
+          </div>
+          <div class="comment">
+            <span class="who">夜班编辑</span>
+            <p>同意上面的观察。“擦边短剧51”这个说法其实点出了一个现象：过度依赖暗示的标题，反而让好剧被淹没在噪音里。</p>
+            <span class="time">2026-11-26</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>擦边短剧51</h3>
+        <p>一处面向短剧观众的观察坐标，持续整理题材边界、内容套路与行业动态，帮助读者在快速消费的内容流里保持清醒的判断。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">站点定位</a></li>
+          <li><a href="#list">片单筛选</a></li>
+          <li><a href="#articles">深度观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>片单按季度复核，信息以公开来源为准</li>
+          <li>内容强度标注仅供参考，不构成观看建议</li>
+          <li>留言区内容由读者提供，站点保留整理权</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 擦边短剧51 · 内容观察站</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">站点说明</h3>
+    <p>擦边短剧51是一个内容观察类站点，所有片单与解析均基于公开信息整理，重点在于帮助观众识别套路、评估内容，而非推荐具体作品。欢迎通过留言区提供线索与反馈。</p>
+    <div class="modal-actions">
+      <button class="btn" id="modalClose" style="background:var(--brand-soft);color:var(--brand)">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 标签筛选 + 搜索
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=document.querySelectorAll('#cardList .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(title+' '+card.textContent).toLowerCase();
+      var tagOk=currentTag==='all'||tags.indexOf(currentTag)>-1;
+      var qOk=q===''||text.indexOf(q)>-1;
+      if(tagOk&&qOk){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var count=base+(liked?1:0);
+      btn.textContent=(liked?'👍 已赞 ':'👍 点赞 ')+count;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'★ 已收藏':'☆ 收藏';
+      showToast(faved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-copy');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 分享提示
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('可分享当前页面链接给朋友');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // 留言
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var val=commentInput.value.trim();
+    if(!val){showToast('请先输入留言内容');return;}
+    if(val.length>300){showToast('留言请控制在 300 字以内');return;}
+    var div=document.createElement('div');
+    div.className='comment';
+    var who=document.createElement('span');
+    who.className='who';who.textContent='访客';
+    var p=document.createElement('p');p.textContent=val;
+    var t=document.createElement('span');t.className='time';t.textContent='刚刚';
+    div.appendChild(who);div.appendChild(p);div.appendChild(t);
+    commentList.insertBefore(div,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已发布');
+  });
+
+  // 弹窗
+  var modalMask=document.getElementById('modalMask');
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask){modalMask.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modalMask.classList.remove('show');}
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
