@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>槽人任我槽_吐槽社区与段子创作_槽人任我槽官网</title>
+<meta name="description" content="槽人任我槽是面向年轻人与职场人的吐槽社区，提供段子创作、神评互动、槽点榜单与社群活动，让每一句吐槽都有回声与笑点。">
+<meta name="keywords" content="槽人任我槽,吐槽社区,段子创作,神评互动,槽点榜单">
+<meta name="theme-color" content="#1f2a5a">
+<link rel="canonical" href="https://www.caorenrenwocao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "槽人任我槽",
+  "url": "https://www.caorenrenwocao.example/",
+  "logo": "https://www.caorenrenwocao.example/logo.png",
+  "description": "槽人任我槽是面向年轻人与职场人的吐槽社区，提供段子创作、神评互动、槽点榜单与社群活动。",
+  "foundingDate": "2019-04-18",
+  "sameAs": [
+    "https://weibo.com/caorenrenwocao",
+    "https://www.douyin.com/caorenrenwocao"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "hi@caorenrenwocao.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f2a5a;
+  --brand-2:#3f4fb0;
+  --brand-3:#ffb347;
+  --accent:#e8563f;
+  --ink:#1c2233;
+  --muted:#5a6478;
+  --line:#e2e6f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--brand)}
+.container{width:92%;max-width:var(--maxw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-3),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;
+}
+.main-nav a{
+  font-size:.95rem;color:var(--ink);font-weight:600;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;
+}
+.main-nav a:hover{color:var(--brand-2);border-bottom-color:var(--brand-3);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(255,179,71,.35),transparent 60%),
+    linear-gradient(140deg,#1f2a5a,#33417e 55%,#4a5ab5);
+  color:#fff;padding:3.6rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero p{color:#e6e9f7;max-width:34rem;margin:0 0 1.5rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#fff;font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;
+  cursor:pointer;border:none;font-size:.97rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand-3);color:#2a1d00}
+.btn-primary:hover{background:#ffc66e;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+.hero-visual img{border-radius:13px;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{font-size:.85rem;color:#dfe3f4;margin-top:.7rem;text-align:center}
+
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.6rem}
+.stat strong{display:block;font-size:1.75rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{font-size:1.7rem;margin:0 0 .6rem;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.3rem;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.about-text p{color:var(--muted)}
+.about-text h3{color:var(--brand);margin:1.2rem 0 .4rem;font-size:1.12rem}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-list{list-style:none;padding:0;margin:.6rem 0 0}
+.feature-list li{
+  padding:.5rem 0 .5rem 1.7rem;position:relative;color:var(--muted);
+}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:1rem;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand-3),var(--accent));
+}
+
+/* cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:11px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,79,176,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .9rem;border-radius:999px;font-size:.87rem;cursor:pointer;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd6ee}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dfe3f4}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-tag{
+  font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:.3rem;
+}
+.card h3{margin:0 0 .45rem;font-size:1.06rem;color:var(--brand);line-height:1.5}
+.card p{color:var(--muted);font-size:.92rem;margin:0 0 .8rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted);gap:.5rem}
+.like-btn,.fav-btn{
+  background:#f2f4fb;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;cursor:pointer;font-weight:700;
+  transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{background:#e6eaf8}
+.like-btn.is-liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fav-btn.is-faved{background:var(--brand-3);color:#3a2600;border-color:var(--brand-3)}
+.empty-tip{display:none;color:var(--muted);padding:2rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ranking */
+.ranking{background:linear-gradient(180deg,#eef1fb,#f5f7fc)}
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.rank-num{
+  font-size:1.25rem;font-weight:800;color:var(--brand-2);min-width:2.2rem;text-align:center;
+  background:#eef1fb;border-radius:10px;padding:.2rem .3rem;
+}
+.rank-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.rank-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* timeline / news */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.news-main img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;margin-bottom:1rem}
+.news-main h3{margin:0 0 .5rem;color:var(--brand);font-size:1.25rem}
+.news-main p{color:var(--muted);margin:0 0 .8rem}
+.news-side{display:flex;flex-direction:column;gap:1rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.news-card h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand)}
+.news-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.news-date{font-size:.78rem;color:var(--accent);font-weight:700}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .18s ease;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .18s ease}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.95rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(140deg,#1f2a5a,#4655a8);
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 20px 40px rgba(31,42,90,.25);
+}
+.cta h2{margin:0 0 .7rem;font-size:1.6rem}
+.cta p{color:#dfe3f4;max-width:36rem;margin:0 auto 1.4rem}
+.cta .btn-primary{background:var(--brand-3);color:#2a1d00}
+
+/* footer */
+.site-footer{background:#141a30;color:#c6cde4;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#aab3d0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.22rem 0}
+.site-footer a{color:#c6cde4}
+.site-footer a:hover{color:var(--brand-3);text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8e98b8;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.1rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,42,90,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,48,.6);display:none;
+  align-items:center;justify-content:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{color:var(--muted);margin:0 0 1rem;font-size:.93rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4% 1rem;box-shadow:0 12px 24px rgba(31,42,90,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.65rem .2rem;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:1.75rem}
+  .about-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .rank-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="槽人任我槽首页"><span class="dot" aria-hidden="true"></span>槽人任我槽</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#community">槽点社区</a></li>
+        <li><a href="#ranking">槽点榜单</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">成立七年 · 日均互动 18 万次</span>
+        <h1>槽人任我槽，让每一句<em>吐槽</em>都有回声</h1>
+        <p>槽人任我槽是一个以“理直气壮地说实话”为底色的吐槽社区。我们聚合段子创作、神评互动、槽点榜单与线下开放麦，把日常里的委屈、荒诞与笑点，变成可以被看见、被接住、被转发的表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#community">进入槽点社区</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=70" alt="槽人任我槽社区成员围坐交流吐槽段子与神评的现场" loading="lazy">
+        <figcaption class="hero-caption">每一场开放麦，都是一次被理解的集体松口气</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><strong>320<small>万+</small></strong><span>注册槽友</span></div>
+      <div class="stat"><strong>46<small>万</small></strong><span>原创段子与神评</span></div>
+      <div class="stat"><strong>11<small>城</small></strong><span>线下开放麦站点</span></div>
+      <div class="stat"><strong>92%</strong><span>内容互动满意度</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2>关于槽人任我槽：一个让吐槽变得有分寸的社区</h2>
+        <p>我们相信吐槽不是宣泄恶意，而是用幽默拆解生活。槽人任我槽从 2019 年的一间小办公室起步，如今已经成为横跨内容创作、社群运营与线下演出的完整表达平台。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>槽人任我槽最初只是三位同事在午休时互相吐槽工位的秘密群组。两年后，群组变成了有编辑审核、有创作鼓励、有认真神评回复的社区。我们发现，持续输出的年轻人，往往缺的不是段子，而是一个不被打断的场合。</p>
+          <p>因此我们把产品拆成三块：<strong>一个是槽人任我槽的创作广场</strong>，让段子、图文与语音吐槽都有位置；<strong>一个是神评互动区</strong>，把“接梗”“补刀”“递台阶”的能力做成可被点赞的贡献；<strong>还有一个是线下接力</strong>，让线上的默契在开放麦里被放大。</p>
+          <h3>我们坚持的三条社区准则</h3>
+          <ul class="feature-list">
+            <li>吐槽对事不对人，不留联系方式、不暴露隐私，不拿弱者开玩笑。</li>
+            <li>所有上榜内容经编辑与社区志愿审校两道确认，争议内容公开说明处理过程。</li>
+            <li>鼓励原创与接梗，搬运需授权标注；优质神评与长文作者获得流量与稿酬双支持。</li>
+          </ul>
+          <p>在槽人任我槽，表达的门槛很低，但底线很清楚。你可以在这里自嘲加班、吐槽通勤、调侃甲方，也可以把一句话拆成三行，等一个陌生人用神评接住。</p>
+        </div>
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="槽人任我槽内容编辑团队在开放式工位讨论神评选题" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>槽点社区：正在被讨论的段子与神评</h2>
+        <p>按标签筛选或直接搜索，找到此刻与你处境相同的那句吐槽。每个卡片都可以点赞与收藏，状态会即时保存。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索段子、神评、话题关键词" aria-label="搜索社区内容">
+        <button class="chip is-active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="职场">职场</button>
+        <button class="chip" data-filter="通勤">通勤</button>
+        <button class="chip" data-filter="居家">居家</button>
+        <button class="chip" data-filter="社交">社交</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="职场">
+          <img class="card-img" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="办公室夜色下的电脑屏幕，对应槽人任我槽加班吐槽段子" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">职场</div>
+            <h3>周报的最高境界：把三小时写成三页</h3>
+            <p>神评：有的周报看着在总结工作，其实在总结我的词汇量。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="128">赞 128</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="通勤">
+          <img class="card-img" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70" alt="早高峰地铁站台人流，对应槽人任我槽通勤吐槽内容" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">通勤</div>
+            <h3>地铁到站提示音，是我的早安闹钟</h3>
+            <p>神评：每天被挤成一张压缩饼干，还坚持保持礼貌微笑。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="96">赞 96</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="居家">
+          <img class="card-img" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="居家厨房料理台，对应槽人任我槽居家生活吐槽" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">居家</div>
+            <h3>菜谱上写的“适量”，对我而言是个谜</h3>
+            <p>神评：炒菜三年，终于明白适量等于最后是啥味就啥味。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="74">赞 74</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="社交">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="朋友围坐聚餐聊天，对应槽人任我槽社交场景吐槽" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">社交</div>
+            <h3>饭局上的“下次一定”，是社交里的万用胶带</h3>
+            <p>神评：大家都说下次一定，只有日历知道下次是哪天。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="143">赞 143</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="职场">
+          <img class="card-img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="会议室白板讨论场景，对应槽人任我槽会议吐槽段子" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">职场</div>
+            <h3>开会一小时，结论是先开个会</h3>
+            <p>神评：会议纪要越写越厚，决定越改越小。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="181">赞 181</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="通勤">
+          <img class="card-img" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="雨天城市道路与车流，对应槽人任我槽雨天通勤吐槽" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">通勤</div>
+            <h3>雨天打车排队，比的是谁更会刷新</h3>
+            <p>神评：等车二十分钟，刷新了四十七次，感觉自己练了手腕力量。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="57">赞 57</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的槽点，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="ranking" class="ranking">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Weekly Ranking</span>
+        <h2>本周槽点榜单：被最多人接住的那几句</h2>
+        <p>榜单由社区点赞、神评回复数与编辑推荐加权生成，每周一更新，入榜内容来源公开可查。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item"><span class="rank-num">1</span><div><h3>“我不怕加班，我怕加班还要填加班申请”</h3><p>槽人任我槽本周讨论量第一，衍生出 412 条神评，是职场话题区的常青梗。</p></div></li>
+        <li class="rank-item"><span class="rank-num">2</span><div><h3>“家长群里的收到，是一场没有终点的接力”</h3><p>来自居家生活区的长文吐槽，被 68 位作者续写成系列合集。</p></div></li>
+        <li class="rank-item"><span class="rank-num">3</span><div><h3>“外卖备注写得再客气，配送时间还是佛系”</h3><p>评论区演变成“备注文学”创作大赛，累计收到 900 余条投稿。</p></div></li>
+        <li class="rank-item"><span class="rank-num">4</span><div><h3>“健身房年卡，是给未来的自己买的一份保险”</h3><p>生活方式组年度神评，作者凭此获得槽人任我槽年度新锐创作者提名。</p></div></li>
+        <li class="rank-item"><span class="rank-num">5</span><div><h3>“减肥第一天：热量是算出来的，意志是借来的”</h3><p>轻喜剧风格短句，成为本周转发量最高的段子之一。</p></div></li>
+        <li class="rank-item"><span class="rank-num">6</span><div><h3>“朋友聚会最怕沉默，最不怕一起点菜”</h3><p>社交话题区高赞，被线下开放麦改编成三分钟短表演。</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>槽人任我槽资讯动态</h2>
+        <p>从产品更新到线下活动，这里是槽人任我槽最近的动向与创作者扶持计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=70" alt="槽人任我槽线下开放麦舞台灯光与观众席" loading="lazy">
+          <span class="news-date">2026 年 12 月 1 日</span>
+          <h3>冬季开放麦巡演启动，十一城接力吐槽</h3>
+          <p>槽人任我槽宣布启动 2026 冬季“接住这一句”开放麦巡演，覆盖杭州、成都、武汉、西安等十一座城市。每场设 8 分钟新人时段与 20 分钟神评改编专场，线上报名即日起开放。巡演同时发起共创计划，征集都市生活、通勤体验与职场日常题材的原创段子，入选作品将由社区编辑团队与表演嘉宾联合打磨。</p>
+          <p>本次巡演延续槽人任我槽一贯的社区准则：所有上台内容经审校确认为幽默表达而非人身攻击。现场还设置“神评留言墙”，观众写下的一句话将被随机抽选为下一场短表演的素材。</p>
+        </article>
+        <div class="news-side">
+          <article class="news-card">
+            <span class="news-date">2026 年 11 月 24 日</span>
+            <h3>神评互动区新增“接梗”标签</h3>
+            <p>槽人任我槽神评互动区上线接梗标签，作者与神评者可互相标记合作关系，优质接梗进入每周榜单候选池。</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">2026 年 11 月 12 日</span>
+            <h3>创作者扶持计划第二季公布</h3>
+            <p>面向坚持原创的槽友开放月度稿酬与流量扶持，重点支持通勤、居家与社交场景的系列段子创作。</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">2026 年 10 月 30 日</span>
+            <h3>社区审校志愿者招募完成</h3>
+            <p>首批 120 位志愿者加入槽人任我槽内容审校队伍，参与争议内容复核与处理说明撰写，保障讨论环境健康。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于槽人任我槽的常见问题</h2>
+        <p>点击问题展开查看说明，如仍有疑问可通过页脚邮箱联系社区客服。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>槽人任我槽适合什么样的人使用？</summary>
+          <p>任何愿意用幽默对事不对人地表达日常的人都可以加入。槽人任我槽的内容覆盖职场、通勤、居家、社交与生活方式场景，既有短句段子，也有长文吐槽和神评互动，适合想找共鸣、想练表达或想参加线下开放麦的年轻用户。</p>
+        </details>
+        <details>
+          <summary>发布内容有什么必须遵守的底线？</summary>
+          <p>不得泄露他人隐私、不得进行人身攻击与地域歧视、不得传播未经核实的信息。槽人任我槽对争议内容设有复核流程，作者可提交说明；违反社区准则的内容会被限制展示并附上处理原因。</p>
+        </details>
+        <details>
+          <summary>如何参与线下开放麦？</summary>
+          <p>在“加入我们”板块登记意向并选择城市，社区运营会在活动前一周发送场次与上台时段安排。新人时段优先向首次参与者开放，槽人任我槽现场提供稿本打磨建议与录音回放。</p>
+        </details>
+        <details>
+          <summary>原创内容有稿酬或扶持吗？</summary>
+          <p>有。创作者扶持计划每月评选原创与神评贡献，优秀创作者可获得稿酬、话题推荐位与线下演出名额。槽人任我槽同时为系列创作作者提供选题支持，帮助把零散段子整理成可持续更新的栏目。</p>
+        </details>
+        <details>
+          <summary>如何联系槽人任我槽团队？</summary>
+          <p>合作与内容授权请发送邮件至 hi@caorenrenwocao.example，邮件标题注明“合作”或“授权”。客服工作时间以邮件自动回复说明为准，通常两个工作日内答复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>加入槽人任我槽，说出那句憋了很久的话</h2>
+        <p>无论你只想看个乐子，还是想认真写段子、上台讲一次，槽人任我槽都为你留了位置。注册后即可参与投稿、报名开放麦与加入创作者社群。</p>
+        <button class="btn btn-primary" id="joinBtn">立即加入槽人任我槽</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>槽人任我槽</h3>
+      <p>一个让吐槽有回声的社区。我们聚合原创段子、神评互动与线下开放麦，用幽默拆解日常，用分寸守住表达。</p>
+    </div>
+    <div>
+      <h3>社区导航</h3>
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#community">槽点社区</a></li>
+        <li><a href="#ranking">槽点榜单</a></li>
+        <li><a href="#news">资讯动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul>
+        <li><a href="#join">创作者扶持</a></li>
+        <li><a href="#faq">开放麦报名</a></li>
+        <li><a href="#faq">内容审校志愿者</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>邮箱：hi@caorenrenwocao.example</li>
+        <li>合作授权：标题注明“合作”或“授权”</li>
+        <li>更新日期：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 槽人任我槽 版权所有</span>
+    <span>槽人任我槽 · 吐槽社区 · 段子创作 · 神评互动 · 槽点榜单</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">加入槽人任我槽</h3>
+    <p>已记录你的加入意向。我们会在 3 个工作日内将社区邀请、投稿指南与近期开放麦场次发送到你预留的联系方式。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose" style="background:#eef1fb;color:#1f2a5a;border-color:#dbe1f3">稍后再说</button>
+      <button class="btn btn-primary" id="modalOk" style="background:#1f2a5a;color:#fff">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === '全部') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + num;
+      if(liked) showToast('已点赞，感谢你的共鸣');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('is-faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已收藏到你的槽点夹' : '已取消收藏');
+    });
+  });
+
+  /* 加入弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var joinBtn = document.getElementById('joinBtn');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  joinBtn.addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('意向已提交，欢迎来到槽人任我槽');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
