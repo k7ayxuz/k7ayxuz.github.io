@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>enjoytrader跟单社区_外汇跟单平台_智能交易跟单</title>
+<meta name="description" content="enjoytrader跟单社区是面向个人交易者的智能跟单平台，提供外汇跟单、策略信号筛选、风险控制与交易复盘，帮助新手稳定跟随优质交易员。">
+<meta name="keywords" content="enjoytrader跟单社区,外汇跟单平台,智能交易跟单,跟单交易,策略信号">
+<meta name="author" content="enjoytrader跟单社区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="enjoytrader跟单社区_外汇跟单平台_智能交易跟单">
+<meta property="og:description" content="enjoytrader跟单社区提供外汇跟单、策略信号筛选、风险控制与交易复盘，让个人交易者也能跟随优质交易员。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#122622;
+  --ink-2:#27423c;
+  --muted:#5c736d;
+  --brand:#0e7c66;
+  --brand-2:#12a085;
+  --brand-deep:#0a5c4c;
+  --accent:#e8a33d;
+  --accent-soft:#fdf1dc;
+  --line:#dce8e4;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,70,60,.08);
+  --shadow-lg:0 20px 50px rgba(14,70,60,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.75rem,1.2rem + 2.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem)}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;letter-spacing:.02em;color:var(--ink)}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .65rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);margin:4px 0;border-radius:2px;transition:transform .25s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.5rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  font-weight:500;transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#eaf4f1;color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));
+  color:#fff;border:0;border-radius:12px;padding:.6rem 1.05rem;font-weight:700;
+  cursor:pointer;font-size:.92rem;box-shadow:0 8px 18px rgba(14,124,102,.25);
+  transition:transform .18s,box-shadow .18s;white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(14,124,102,.3)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 520px at 82% -8%,rgba(18,160,133,.28),transparent 62%),
+    radial-gradient(760px 480px at 6% 108%,rgba(232,163,61,.2),transparent 58%),
+    linear-gradient(160deg,#0d3f36 0%,#0e6455 52%,#0a4a3e 100%);
+  color:#eafaf6;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:340px;
+  background:linear-gradient(180deg,transparent,rgba(244,248,247,.98));
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.83rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:#9fe6d3;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{font-size:clamp(1rem,.95rem + .3vw,1.14rem);color:#c9ece3;max-width:46ch;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.78rem 1.4rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#d98d1d);color:#2a1c02;box-shadow:0 12px 26px rgba(232,163,61,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(232,163,61,.4);color:#2a1c02}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eafaf6;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:520px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + .7vw,1.5rem);color:#fff;line-height:1.2}
+.stat span{font-size:.8rem;color:#a9d9cd;letter-spacing:.02em}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  box-shadow:var(--shadow-lg);padding:1.1rem;transform:rotate(-1.1deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.85rem}
+.hero-card .cap strong{font-size:.98rem}
+.hero-card .cap small{color:var(--muted);font-size:.8rem}
+.signal-bar{display:flex;align-items:flex-end;gap:.35rem;height:64px;margin-top:.9rem;padding:.5rem;background:#f1f7f5;border-radius:12px}
+.signal-bar i{flex:1;background:linear-gradient(180deg,var(--brand-2),var(--brand-deep));border-radius:5px 5px 3px 3px;animation:grow 1.1s ease both}
+.signal-bar i:nth-child(odd){background:linear-gradient(180deg,#ffc470,var(--accent))}
+@keyframes grow{from{height:6px;opacity:.3}to{opacity:1}}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5.5vw,4.6rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.bg-white{background:#fff;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(14,70,60,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.feature-card::before{
+  content:"";position:absolute;left:0;top:0;height:3px;width:100%;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0d7}
+.feature-card:hover::before{transform:scaleX(1)}
+.feature-card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#e7f5f1;color:var(--brand-deep);margin-bottom:.9rem;
+}
+.feature-card h3{margin-bottom:.45rem}
+.feature-card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+
+/* ===== 筛选 & 策略 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#f2fbf8}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;min-width:min(100%,260px)}
+.search-box input{
+  width:100%;padding:.6rem .8rem .6rem 2.3rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,160,133,.16)}
+.search-box svg{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+
+.trader-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.trader{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.trader:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.trader-media{position:relative;aspect-ratio:16/9;background:#dceee9}
+.trader-media img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(10,74,62,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.badge.gold{background:rgba(232,163,61,.95);color:#2a1c02}
+.trader-body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.trader-body h3{margin:0;font-size:1.06rem}
+.trader-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted)}
+.trader-meta span{background:#f1f7f5;border-radius:8px;padding:.15rem .5rem}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.2rem 0 .1rem}
+.metrics div{background:#f6faf9;border-radius:10px;padding:.45rem .5rem;text-align:center;border:1px solid #e6f1ed}
+.metrics b{display:block;font-size:.95rem;color:var(--brand-deep)}
+.metrics small{font-size:.7rem;color:var(--muted)}
+.trader-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .7rem;
+  font-size:.83rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);background:#f2fbf8;color:var(--brand-deep)}
+.act[data-active="true"]{background:#eaf7f3;border-color:var(--brand-2);color:var(--brand-deep)}
+.act .heart{transition:transform .2s}
+.act[data-active="true"] .heart{transform:scale(1.16)}
+.empty-note{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty-note.show{display:block}
+
+/* ===== 流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;transition:box-shadow .2s,transform .2s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-size:1.5rem;font-weight:800;color:var(--accent);
+  letter-spacing:.04em;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ===== 风险 & 数据 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.65rem;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#e7f5f1;color:var(--brand-deep);
+  font-size:.78rem;font-weight:800;display:grid;place-items:center;margin-top:.25rem;
+}
+.data-band{
+  background:linear-gradient(140deg,#0d3f36,#0e6b59);color:#eafaf6;border-radius:20px;
+  padding:clamp(1.5rem,4vw,2.6rem);box-shadow:var(--shadow-lg);
+}
+.data-band .grid-4{margin-top:1.4rem}
+.data-band .kpi{text-align:center;padding:.9rem .5rem;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.data-band .kpi b{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);color:#ffd79a;line-height:1.2}
+.data-band .kpi small{color:#a9d9cd;font-size:.8rem}
+
+/* ===== 资讯 ===== */
+.news-list{display:grid;gap:1rem}
+.news{display:grid;grid-template-columns:150px 1fr;gap:1.release;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:box-shadow .2s,transform .2s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;width:100%}
+.news time{font-size:.78rem;color:var(--muted);letter-spacing:.03em}
+.news h3{font-size:1.01rem;margin:.25rem 0 .35rem}
+.news p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .3rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfe0d7;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{padding:0 1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* ===== 表格 ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1rem .5rem;color:var(--muted);font-size:.86rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f1f7f5;color:var(--ink);font-weight:700;font-size:.87rem;white-space:nowrap}
+tbody tr:hover{background:#f8fcfb}
+td strong{color:var(--brand-deep)}
+
+/* ===== Footer ===== */
+.site-footer{background:#0b2f29;color:#c3e3db;padding:clamp(2.2rem,5vw,3.4rem) 0 1.2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.75rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c3e3db;font-size:.9rem}
+.site-footer a:hover{color:#ffd79a}
+.footer-brand p{font-size:.9rem;color:#a6cdc4;max-width:34ch}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+.footer-logo svg{width:30px;height:30px}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;padding-top:1.1rem;font-size:.82rem;color:#8fb9af}
+
+/* ===== Floating UI ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,124,102,.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#0b2f29;color:#eafaf6;
+  padding:.7rem 1.1rem;border-radius:12px;font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1.2rem;
+  background:rgba(6,28,24,.55);backdrop-filter:blur(3px);
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-panel h3{margin-bottom:.5rem}
+.modal-panel p{font-size:.92rem;color:var(--muted)}
+.field{display:grid;gap:.35rem;margin-bottom:.8rem}
+.field label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,160,133,.15)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.btn-sm{padding:.55rem 1rem;font-size:.88rem;border-radius:10px}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-outline:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#f2fbf8}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{transform:none;max-width:560px}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .trader-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.28s ease;box-shadow:var(--shadow);
+  }
+  .nav-links.open{max-height:420px;opacity:1;visibility:visible;padding-top:.8rem}
+  .nav-links a{padding:.75rem .8rem;border-radius:12px}
+  .header-cta{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.grid-4,.steps,.trader-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{min-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="enjoytrader跟单社区 首页">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0e7c66"/>
+        <path d="M14 44 L26 28 L36 36 L50 18" fill="none" stroke="#ffd79a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="50" cy="18" r="5" fill="#ffd79a"/>
+      </svg>
+      <span>enjoytrader<b>跟单社区</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">社区能力</a></li>
+        <li><a href="#traders">策略交易员</a></li>
+        <li><a href="#flow">跟单流程</a></li>
+        <li><a href="#risk">风险控制</a></li>
+        <li><a href="#insights">社区洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="header-cta" style="display:inline-block;margin-left:.4rem">免费加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">智能交易跟单 · 策略信号社区</span>
+        <h1>enjoytrader跟单社区<br>让<em>外汇跟单</em>变得透明、可控、可复盘</h1>
+        <p class="hero-lead">在enjoytrader跟单社区，真实的交易员、实时的策略信号与清晰的回撤数据被放在同一张桌面上。无论是刚接触跟单社区的新手，还是需要分散账户风险的资深交易者，都能在这里找到与自己节奏匹配的智能交易跟单方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#traders">查看策略榜单</a>
+          <a class="btn btn-ghost" href="#flow">了解跟单流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,860+</b><span>入驻策略交易员</span></div>
+          <div class="stat"><b>24 小时</b><span>信号同步延迟监控</span></div>
+          <div class="stat"><b>6 类</b><span>风险偏好筛选维度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="实时跟单信号示意">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70" alt="enjoytrader跟单社区交易者查看外汇跟单行情与策略信号的屏幕">
+        <div class="cap">
+          <strong>EUR/USD · 趋势跟随策略</strong>
+          <small>信号同步中</small>
+        </div>
+        <div class="signal-bar" aria-hidden="true">
+          <i style="height:38%;animation-delay:.05s"></i>
+          <i style="height:62%;animation-delay:.15s"></i>
+          <i style="height:48%;animation-delay:.25s"></i>
+          <i style="height:78%;animation-delay:.35s"></i>
+          <i style="height:56%;animation-delay:.45s"></i>
+          <i style="height:90%;animation-delay:.55s"></i>
+          <i style="height:70%;animation-delay:.65s"></i>
+          <i style="height:84%;animation-delay:.75s"></i>
+          <i style="height:60%;animation-delay:.85s"></i>
+          <i style="height:96%;animation-delay:.95s"></i>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="features" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区能力</span>
+        <h2>一个跟单社区，解决从选人到风控的全链路问题</h2>
+        <p>跟单交易真正的难点，从来不只是“点一下跟随”。enjoytrader跟单社区把策略筛选、仓位映射、异常告警与交易复盘串成完整闭环，让外汇跟单平台的使用体验回到理性与纪律本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l5-6 4 3 6-8"/><path d="M17 6h4v4"/></svg>
+          </div>
+          <h3>多维策略筛选</h3>
+          <p>按收益区间、最大回撤、交易频次、持仓周期与品种偏好交叉筛选，快速收敛出符合自身风险承受度的交易员名单，拒绝只看单一收益数字。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 7.6-8 9-4.5-1.4-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>风险映射前置</h3>
+          <p>跟随前即可设定单笔风险比例、最大同时持仓数量与账户级止损线，系统在信号到来时按你的资金规模自动折算手数，避免跟单变成被动重仓。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <h3>同步延迟可见</h3>
+          <p>每条策略信号都带有从发出到成交的链路时间标记。延迟异常会触发社区提示，让跟单用户清楚知道自己在跟的是实时信号还是滞后信号。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 4-6"/></svg>
+          </div>
+          <h3>持仓结构拆解</h3>
+          <p>把账户的品种分布、多空比例与浮亏浮盈拆开呈现，帮助交易者理解策略当前处于加仓阶段还是减仓阶段，而不是仅凭一条净值曲线做判断。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/></svg>
+          </div>
+          <h3>复盘记录沉淀</h3>
+          <p>每一次跟随、暂停与解除都会写入个人交易日志，附上当时的信号截图与备注。时间拉长后，这份记录就是最诚实的策略匹配报告。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/></svg>
+          </div>
+          <h3>社区讨论氛围</h3>
+          <p>策略主页下可展开讨论串，围绕回撤原因、行情阶段与执行细节交流。跟单社区的价值不止于复制订单，更在于把交易经验讲清楚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="traders">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">策略交易员</span>
+        <h2>可筛选的智能交易跟单榜单</h2>
+        <p>下面收录的是enjoytrader跟单社区当前活跃的几类代表性策略。你可以按风格标签快速筛掉不适合自己的品种，再用搜索框输入交易员名称、策略关键词或交易品种，前端会立即给出过滤结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="策略风格筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部策略</button>
+          <button class="chip" data-filter="趋势" aria-pressed="false">趋势跟随</button>
+          <button class="chip" data-filter="套利" aria-pressed="false">套利对冲</button>
+          <button class="chip" data-filter="波段" aria-pressed="false">中线波段</button>
+          <button class="chip" data-filter="短线" aria-pressed="false">日内短线</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+          <input type="search" id="traderSearch" placeholder="搜索交易员、品种或策略" aria-label="搜索策略交易员">
+        </div>
+      </div>
+
+      <div class="trader-grid" id="traderGrid">
+        <article class="trader" data-tag="趋势" data-keywords="林砚 趋势跟随 eurusd 黄金 智能交易跟单">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=700&q=70" alt="趋势跟随交易员林砚在enjoytrader跟单社区的操作台与策略曲线">
+            <span class="badge gold">社区推荐</span>
+          </div>
+          <div class="trader-body">
+            <h3>林砚 · 趋势跟随</h3>
+            <div class="trader-meta"><span>趋势跟随</span><span>EUR/USD</span><span>XAU/USD</span><span>持仓 3–9 天</span></div>
+            <div class="metrics">
+              <div><b>14.2%</b><small>近 12 月</small></div>
+              <div><b>9.6%</b><small>最大回撤</small></div>
+              <div><b>1.85</b><small>盈亏比</small></div>
+            </div>
+            <p>专注欧美盘时段的中期趋势捕捉，信号数量克制，适合能接受阶段性浮亏、偏好低频跟单的用户。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="218" aria-pressed="false"><span class="heart">♥</span><span class="count">218</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 12</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trader" data-tag="套利" data-keywords="苏屿 套利对冲 交叉盘 智能交易跟单">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1554260570-53a0b0f2c0a2?auto=format&fit=crop&w=700&q=70" alt="套利对冲交易员苏屿在enjoytrader跟单社区展示交叉盘价差走势">
+            <span class="badge">稳健型</span>
+          </div>
+          <div class="trader-body">
+            <h3>苏屿 · 套利对冲</h3>
+            <div class="trader-meta"><span>套利对冲</span><span>交叉盘</span><span>多空配对</span><span>持仓 1–3 天</span></div>
+            <div class="metrics">
+              <div><b>9.8%</b><small>近 12 月</small></div>
+              <div><b>5.1%</b><small>最大回撤</small></div>
+              <div><b>2.40</b><small>盈亏比</small></div>
+            </div>
+            <p>以价差回归为核心逻辑，账户内同时持有多空配对仓位，波动相对平滑，适合首次尝试外汇跟单平台的用户。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="164" aria-pressed="false"><span class="heart">♥</span><span class="count">164</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 8</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trader" data-tag="波段" data-keywords="陈屿舟 波段 GBP/USD 原油 跟单社区">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=700&q=70" alt="中线波段交易员陈屿舟在enjoytrader跟单社区分析英镑与原油走势">
+            <span class="badge">波段</span>
+          </div>
+          <div class="trader-body">
+            <h3>陈屿舟 · 中线波段</h3>
+            <div class="trader-meta"><span>中线波段</span><span>GBP/USD</span><span>原油</span><span>持仓 5–15 天</span></div>
+            <div class="metrics">
+              <div><b>18.6%</b><small>近 12 月</small></div>
+              <div><b>13.4%</b><small>最大回撤</small></div>
+              <div><b>1.62</b><small>盈亏比</small></div>
+            </div>
+            <p>围绕宏观事件驱动的中线布局，单笔仓位偏重，收益与波动同步放大，建议使用独立子账户跟随。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="302" aria-pressed="false"><span class="heart">♥</span><span class="count">302</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 21</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trader" data-tag="短线" data-keywords="何芷 日内短线 USD/JPY 智能交易跟单">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=700&q=70" alt="日内短线交易员何芷在enjoytrader跟单社区盯盘美元兑日元分时行情">
+            <span class="badge">高频</span>
+          </div>
+          <div class="trader-body">
+            <h3>何芷 · 日内短线</h3>
+            <div class="trader-meta"><span>日内短线</span><span>USD/JPY</span><span>盘中平仓</span><span>持仓当日</span></div>
+            <div class="metrics">
+              <div><b>11.5%</b><small>近 12 月</small></div>
+              <div><b>8.2%</b><small>最大回撤</small></div>
+              <div><b>1.41</b><small>盈亏比</small></div>
+            </div>
+            <p>依靠亚洲盘与欧洲盘开盘时段的波动捕捉短线机会，信号较密，需要较快的成交环境与稳定的网络。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="127" aria-pressed="false"><span class="heart">♥</span><span class="count">127</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 6</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trader" data-tag="趋势" data-keywords="周穆 趋势跟随 指数 智能交易跟单">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="趋势跟单交易员周穆在enjoytrader跟单社区查看全球指数策略表现">
+            <span class="badge">趋势跟随</span>
+          </div>
+          <div class="trader-body">
+            <h3>周穆 · 指数趋势</h3>
+            <div class="trader-meta"><span>趋势跟随</span><span>美指</span><span>德指</span><span>持仓 4–10 天</span></div>
+            <div class="metrics">
+              <div><b>16.3%</b><small>近 12 月</small></div>
+              <div><b>11.0%</b><small>最大回撤</small></div>
+              <div><b>1.77</b><small>盈亏比</small></div>
+            </div>
+            <p>用一到两条核心均线判断方向，只在波动率放大时开仓，适合希望在趋势行情中获取较完整利润的跟单者。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="241" aria-pressed="false"><span class="heart">♥</span><span class="count">241</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 15</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trader" data-tag="套利" data-keywords="顾衍 套利对冲 贵金属 跟单社区">
+          <div class="trader-media">
+            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=700&q=70" alt="贵金属套利交易员顾衍在enjoytrader跟单社区查看黄金与白银价差图">
+            <span class="badge gold">低回撤</span>
+          </div>
+          <div class="trader-body">
+            <h3>顾衍 · 贵金属对冲</h3>
+            <div class="trader-meta"><span>套利对冲</span><span>XAU/USD</span><span>XAG/USD</span><span>持仓 2–6 天</span></div>
+            <div class="metrics">
+              <div><b>8.9%</b><small>近 12 月</small></div>
+              <div><b>4.6%</b><small>最大回撤</small></div>
+              <div><b>2.15</b><small>盈亏比</small></div>
+            </div>
+            <p>以金银比价与跨品种对冲为主要收益来源，回撤控制表现突出，适合作为组合中的稳定配置部分。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="189" aria-pressed="false"><span class="heart">♥</span><span class="count">189</span> 点赞</button>
+              <button class="act fav-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="act comment-btn">评论 9</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的交易员或策略，请更换筛选标签，或尝试搜索“趋势”“对冲”“日元”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="flow" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">跟单流程</span>
+        <h2>四步完成首次跟单，从注册到复盘</h2>
+        <p>enjoytrader跟单社区把开户、绑定、参数设置与执行监控拆成清晰步骤。每一步都有对应的数据提示，减少首次使用外汇跟单平台时的不确定感。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>创建并验证账户</h3>
+          <p>完成实名与风险测评后，选择跟单专用子账户。社区会根据你的风险偏好给出初始仓位建议，并记录在账户档案中。</p>
+        </article>
+        <article class="step">
+          <h3>挑选策略并订阅</h3>
+          <p>在策略榜单中使用标签与搜索过滤交易员，进入详情页查看净值曲线、回撤区间与持仓分布，确认后一键订阅。</p>
+        </article>
+        <article class="step">
+          <h3>设置风险映射</h3>
+          <p>填写单笔风险比例、最大持仓品种数与账户止损线。系统按比例折算手数，保证不同资金规模下风险敞口一致。</p>
+        </article>
+        <article class="step">
+          <h3>执行监控与复盘</h3>
+          <p>跟单期间可随时暂停、部分跟随或解除订阅。每笔信号的执行结果与延迟都会进入交易日志，便于周期性复盘。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="kicker">风险控制</span>
+            <h2>跟单不是把账户交出去，而是把纪律写进参数</h2>
+            <p>跟单社区最容易失控的环节，是忽略仓位换算与相关性叠加。enjoytrader跟单社区把这些提醒前置到订阅之前，让风险管理成为系统的一部分。</p>
+          </div>
+          <ul class="checklist">
+            <li>持仓相关性提示：同一方向的多条策略同时开仓时，社区会合并计算总敞口并标注重叠度。</li>
+            <li>回撤阈值提醒：当策略历史最大回撤区间被突破，系统会在交易日志中标记异常并提示复核。</li>
+            <li>单日波动约束：可设置单日最大亏损幅度，触及后自动暂停新信号执行，保留已有持仓决策权。</li>
+            <li>信号熔断机制：连续错误信号或极端延迟持续出现时，订阅状态会被标记为待观察。</li>
+            <li>复盘节奏建议：按照周维度核对漂移，月维度评估策略与个人目标的匹配度。</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="enjoytrader跟单社区风险管理面板上的仓位换算与回撤监控记录">
+        </div>
+      </div>
+
+      <div class="data-band" style="margin-top:2.4rem">
+        <h2 style="color:#fff;margin-bottom:.4rem">社区运行数据观察</h2>
+        <p style="color:#bfe6dc;max-width:60ch;margin:0">以下为enjoytrader跟单社区当前可公开的运行指标，用于帮助用户判断平台活跃度与信号质量水位。</p>
+        <div class="grid-4">
+          <div class="kpi"><b>42 万+</b><small>累计同步信号条数</small></div>
+          <div class="kpi"><b>3.2 秒</b><small>信号平均同步延迟</small></div>
+          <div class="kpi"><b>71%</b><small>策略月度留存比例</small></div>
+          <div class="kpi"><b>96.4%</b><small>订单执行成功率</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区洞察</span>
+        <h2>跟单社区里的行情与策略笔记</h2>
+        <p>围绕外汇跟单、策略信号与智能交易跟单的实践观察，enjoytrader跟单社区持续更新交易者的真实记录与阶段性判断。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=500&q=70" alt="交易者在enjoytrader跟单社区记录欧元兑美元趋势策略的阶段表现">
+          <div>
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>趋势跟随策略在震荡区的信号收缩</h3>
+            <p>进入 12 月后，主要货币对波动区间收窄，趋势跟单类策略的信号触发频率明显下降。社区统计显示，主动降低频率、等待方向确认的策略在回撤控制上表现更稳定，盲目加倍的跟单者则在震荡中消耗了较多手续费。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=500&q=70" alt="跟单订阅者在enjoytrader跟单社区对比多条策略的相关性">
+          <div>
+            <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+            <h3>多策略同时订阅时，相关性比收益率更重要</h3>
+            <p>不少跟单用户在社区提问：为什么单看每个策略都不错，组合起来却波动很大？答案往往藏在持仓相关性里。当三条策略在同一时段做多同一货币对，组合敞口会成倍放大，因此订阅前查看持仓分布与方向重叠度十分必要。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=500&q=70" alt="智能交易跟单账户中信号同步延迟与成交时间的对比记录">
+          <div>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>同步延迟如何影响日内短线跟单</h3>
+            <p>日内短线策略持仓时间短，价格对延迟极为敏感。社区执行的延迟监测显示，同步耗时超过五秒时，短线策略的滑点成本上升明显。因此选择智能交易跟单时，建议把延迟指标与策略持仓周期放在一起评估。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=70" alt="enjoytrader跟单社区中的套利对冲策略价差回归分析">
+          <div>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <h3>套利对冲策略为何回撤温和却需要耐心</h3>
+            <p>以价差回归为核心的套利策略，收益释放往往较为均匀，但因单笔利润空间有限，需要较长时间积累。社区内部讨论的共识是：这类策略更适合作为组合底仓，而不是追求短期排名冲刺的主力仓位。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">方案对比</span>
+        <h2>不同跟单需求下的社区方案参考</h2>
+        <p>为避免“一刀切”的仓位安排，enjoytrader跟单社区按承受能力给出几类常见方案，用于对照自身情况调整参数。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>enjoytrader跟单社区方案要素对照（示例参数，可按个人情况调整）</caption>
+          <thead>
+            <tr>
+              <th scope="col">方案类型</th>
+              <th scope="col">适配人群</th>
+              <th scope="col">建议策略数量</th>
+              <th scope="col">单笔风险比例</th>
+              <th scope="col">跟单节奏</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>稳健起步</strong></td>
+              <td>首次使用外汇跟单平台</td>
+              <td>1–2 条</td>
+              <td>0.3%–0.5%</td>
+              <td>以中线波段与对冲为主</td>
+            </tr>
+            <tr>
+              <td><strong>均衡组合</strong></td>
+              <td>已有跟单经验</td>
+              <td>2–4 条</td>
+              <td>0.5%–1.0%</td>
+              <td>趋势、波段与对冲搭配</td>
+            </tr>
+            <tr>
+              <td><strong>主动进取</strong></td>
+              <td>能接受明显回撤</td>
+              <td>3–5 条</td>
+              <td>1.0%–1.5%</td>
+              <td>短周期与趋势并行</td>
+            </tr>
+            <tr>
+              <td><strong>观察期</strong></td>
+              <td>暂不投入真实资金</td>
+              <td>1 条</td>
+              <td>模拟盘练习</td>
+              <td>以复盘与验证为主</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于enjoytrader跟单社区的集中解答</h2>
+        <p>点击问题即可展开答案，涵盖跟单原理、风险认知、策略选择与社区使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>跟单社区里的信号是怎么同步到我账户的？</summary>
+          <div class="answer">交易员平仓或开仓后，信号会被写入社区同步通道，系统按照你事先设定的风险映射比例折算手数，再推送至你的跟单子账户执行。你可以看到每条信号的发出时间、接收时间与成交时间，延迟异常会被单独标记。</div>
+        </details>
+        <details>
+          <summary>新手应该先看收益率还是先看回撤？</summary>
+          <div class="answer">建议先看回撤与持仓分布，再看收益率。回撤决定了你在跟随过程中需要承受多大的账户波动，也直接影响你能否拿得住策略。只要回撤区间超出你的心理承受范围，哪怕收益率再高也不适合跟随。</div>
+        </details>
+        <details>
+          <summary>同时订阅多条策略，需要注意什么？</summary>
+          <div class="answer">重点关注相关性。如果多条策略在同一时段围绕同一品种、同一方向开仓，总敞口会被成倍放大。enjoytrader跟单社区会在持仓分布中标注重叠度，建议定期检查并适当分散方向与品种。</div>
+        </details>
+        <details>
+          <summary>跟单过程中可以随时暂停或解除吗？</summary>
+          <div class="answer">可以。你可以在账户中设置暂停新信号执行，已有持仓按自身判断处理；也可以解除订阅。所有操作都会记录在交易日志中，便于之后回看当时的决策依据。</div>
+        </details>
+        <details>
+          <summary>智能交易跟单和人工跟单有什么区别？</summary>
+          <div class="answer">智能交易跟单强调参数化与自动化执行，包含风险映射、延迟监控、异常熔断等机制；人工跟单更多依赖用户自己盯盘与下单。对个人交易者而言，把纪律交给系统、把判断留给复盘，往往更容易长期坚持。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="data-band" style="text-align:center">
+        <h2 style="color:#fff">加入enjoytrader跟单社区，开始你的第一条跟随策略</h2>
+        <p style="color:#bfe6dc;max-width:56ch;margin:0 auto 1.4rem">从观察一条策略开始，逐步建立属于自己的跟单纪律。社区提供风险测评、策略筛选与交易日志，帮助你在外汇跟单的路上走得更稳。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openJoin">填写加入意向</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#12a085"/>
+            <path d="M14 44 L26 28 L36 36 L50 18" fill="none" stroke="#ffd79a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>enjoytrader跟单社区</span>
+        </div>
+        <p>面向个人交易者的智能交易跟单社区，提供外汇跟单策略筛选、风险映射与交易复盘。交易有风险，跟单需谨慎。</p>
+      </div>
+      <div>
+        <h4>社区内容</h4>
+        <ul>
+          <li><a href="#features">社区能力</a></li>
+          <li><a href="#traders">策略交易员</a></li>
+          <li><a href="#insights">社区洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>跟单服务</h4>
+        <ul>
+          <li><a href="#flow">跟单流程</a></li>
+          <li><a href="#risk">风险控制</a></li>
+          <li><a href="#plans">方案对比</a></li>
+          <li><a href="#join">加入社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区说明</h4>
+        <ul>
+          <li><a href="#faq">信号同步机制</a></li>
+          <li><a href="#risk">回撤与熔断</a></li>
+          <li><a href="#plans">仓位参数参考</a></li>
+          <li><a href="#join">复制页面链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 enjoytrader跟单社区 · 外汇跟单与智能交易跟单信息服务平台</span>
+      <span>页面内容仅供参考，不构成投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-panel">
+    <h3 id="joinTitle">加入enjoytrader跟单社区</h3>
+    <p>留下你的跟单偏好，社区会为你准备策略筛选清单与风险参数建议。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="jName">称呼</label>
+        <input id="jName" name="name" type="text" placeholder="怎么称呼你" required>
+      </div>
+      <div class="field">
+        <label for="jStyle">想关注的策略风格</label>
+        <select id="jStyle" name="style">
+          <option>趋势跟随</option>
+          <option>套利对冲</option>
+          <option>中线波段</option>
+          <option>日内短线</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="jNote">补充说明（可选）</label>
+        <textarea id="jNote" name="note" rows="3" placeholder="例如：希望回撤控制在 6% 以内"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="closeJoin">取消</button>
+        <button type="submit" class="btn btn-primary btn-sm">提交意向</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"enjoytrader跟单社区",
+  "alternateName":"enjoytrader",
+  "url":"https://www.enjoytrader.example/",
+  "description":"enjoytrader跟单社区是面向个人交易者的智能跟单平台，提供外汇跟单、策略信号筛选、风险控制与交易复盘。",
+  "foundingDate":"2026-01-01",
+  "areaServed":"CN",
+  "sameAs":["https://www.enjoytrader.example/community"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"enjoytrader跟单社区",
+  "url":"https://www.enjoytrader.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.enjoytrader.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"跟单社区里的信号是怎么同步到我账户的？","acceptedAnswer":{"@type":"Answer","text":"交易员开仓或平仓后，信号写入社区同步通道，系统按预设的风险映射比例折算手数，再推送至跟单子账户执行，并显示发出、接收与成交时间。"}},
+    {"@type":"Question","name":"新手应该先看收益率还是先看回撤？","acceptedAnswer":{"@type":"Answer","text":"建议先看回撤与持仓分布，再看收益率。回撤决定跟随过程中的账户波动，超出心理承受范围的策略不适合跟随。"}},
+    {"@type":"Question","name":"同时订阅多条策略，需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"重点关注相关性。多条策略同向同品种开仓会放大总敞口，社区会在持仓分布中标注重叠度，建议分散方向与品种。"}},
+    {"@type":"Question","name":"智能交易跟单和人工跟单有什么区别？","acceptedAnswer":{"@type":"Answer","text":"智能交易跟单强调参数化与自动化执行，包含风险映射、延迟监控与异常熔断，人工跟单更依赖自身盯盘下单。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 策略筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('traderSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.trader'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentFilter === 'all' || card.dataset.tag === currentFilter;
+      var kw = ((card.dataset.keywords || '') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || kw.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 评论 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(btn.dataset.count, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      n = on ? n - 1 : n + 1;
+      btn.dataset.count = n;
+      countEl.textContent = n;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.dataset.active = on ? 'false' : 'true';
+      if(!on){ toast('已为这条策略点赞'); }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.active === 'true';
+      btn.dataset.active = on ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏该策略' : '已收藏，可在个人列表查看');
+    });
+  });
+
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.textContent;
+      var n = parseInt(label.replace(/\D/g,''), 10) || 0;
+      var opened = btn.dataset.open === 'true';
+      btn.dataset.open = opened ? 'false' : 'true';
+      btn.textContent = opened ? ('评论 ' + n) : ('收起评论 · ' + n);
+      toast(opened ? '已收起讨论串' : '评论串已展开，可查看跟单者交流');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); })
+        .catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  /* 加入弹窗 */
+  var modal = document.getElementById('joinModal');
+  var openBtn = document.getElementById('openJoin');
+  var closeBtn = document.getElementById('closeJoin');
+  var form = document.getElementById('joinForm');
+
+  function openModal(){ modal.classList.add('show'); document.getElementById('jName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jName').value.trim();
+    var style = document.getElementById('jStyle').value;
+    modal.classList.remove('show');
+    toast(name ? (name + '，已记录你对“' + style + '”的关注') : '已记录你的跟单意向');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前区块高亮 */
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var sections = navAnchors.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
